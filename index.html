@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeDash</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700|Fira+Mono|Montserrat:400,700|Lato:400,700|Poppins:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="practice.html">Practice</a></li>
+            <li><a href="test.html">Test</a></li>
+            <li><a href="progress.html">Progress</a></li>
+            <li><a href="challenges.html">Challenges</a></li>
+                        <li><a href="#learn">Learn</a></li>
+            <li class="settings-dropdown">
+                <a href="#settings" class="settings-icon" title="Settings"><i class="fas fa-cog"></i></a>
+                <div class="settings-menu">
+                    <div class="settings-option">
+                        <label>Theme</label>
+                        <div class="theme-switch">
+                            <span>Light</span>
+                            <label class="switch">
+                                <input type="checkbox" id="theme-toggle">
+                                <span class="slider"></span>
+                            </label>
+                            <span>Dark</span>
+                        </div>
+                    </div>
+                    <div class="settings-option">
+                        <label for="font-size">Font Size</label>
+                        <select id="font-size">
+                            <option value="16px">Small</option>
+                            <option value="18px" selected>Medium</option>
+                            <option value="20px">Large</option>
+                            <option value="24px">Extra Large</option>
+                        </select>
+                    </div>
+                    <div class="settings-option">
+                        <label for="font-style">Font Style</label>
+                        <select id="font-style">
+                            <option value="Roboto, sans-serif">Roboto</option>
+                            <option value="Fira Mono, monospace">Fira Mono</option>
+                            <option value="Montserrat, sans-serif">Montserrat</option>
+                            <option value="Lato, sans-serif">Lato</option>
+                            <option value="Poppins, sans-serif">Poppins</option>
+                        </select>
+                    </div>
+                    <div class="settings-option">
+                        <label for="backspace-toggle">Backspace Allowed</label>
+                        <label class="switch">
+                            <input type="checkbox" id="backspace-toggle" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </li>
+            <li class="profile-dropdown">
+                <a href="#profile" class="profile-icon"><i class="fas fa-user-circle"></i> Profile <i class="fas fa-caret-down"></i></a>
+                <div class="profile-menu">
+                    <a href="login.html">Login</a>
+                    <a href="signup.html">Sign Up</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+    <section class="intro-section">
+        <h1>Welcome to CodeDash!</h1>
+        <p>
+            CodeDash is your all-in-one platform to improve your typing speed and coding accuracy. Practice, test your skills, track your progress, and take on exciting challenges designed for coders of all levels. Start your journey to becoming a faster, more accurate typist today!
+        </p>
+        <button class="start-typing-btn" onclick="window.location.href='practice.html'">Start Typing</button>
+    </section>
+
+
+
+    <section class="feature-slider-section">
+
+           
+        <h2 class="features-heading">Features</h2>
+        <div class="feature-slider">
+            <div class="feature-slide" data-slide="0">
+                <h2>Practice</h2>
+                <p>Sharpen your typing and coding skills with tailored practice sessions.</p>
+            </div>
+            <div class="feature-slide" data-slide="1">
+                <h2>Test</h2>
+                <p>Challenge yourself with timed tests and measure your improvement.</p>
+            </div>
+            <div class="feature-slide" data-slide="2">
+                <h2>Progress</h2>
+                <p>Track your progress over time with detailed analytics and reports.</p>
+            </div>
+            <div class="feature-slide" data-slide="3">
+                <h2>Challenges</h2>
+                <p>Compete in coding and typing challenges to earn badges and rewards.</p>
+            </div>
+            <div class="feature-slide" data-slide="4">
+                <h2>Settings</h2>
+                <p>Customize your experience to suit your preferences and needs.</p>
+            </div>
+            <div class="feature-slide" data-slide="5">
+                <h2>Learn</h2>
+                <p>Access tutorials and resources to boost your coding and typing knowledge.</p>
+            </div>
+            <div class="feature-slide" data-slide="6">
+                <h2>Profile</h2>
+                <p>Manage your account, achievements, and personal stats.</p>
+            </div>
+        </div>
+        <button class="lets-start-btn" onclick="window.location.href='#learn'">Let's Start</button>
+    </section>
+        <section class="about-section">
+        <h2>About</h2>
+        <p>
+            CodeDash is designed to help users enhance their typing speed and coding proficiency through interactive practice, tests, and challenges. Whether you are a beginner or an experienced coder, CodeDash provides a comprehensive platform to track your progress, compete with others, and access valuable learning resources. Our goal is to make learning and improving typing and coding skills engaging, effective, and fun for everyone.
+        </p>
+    </section>
+     <section class="contact-section">
+                <h2>Contact Us</h2>
+                <p>
+                    <strong>Phone:</strong> +91 1234567890<br>
+                    <strong>Email:</strong> <a href="mailto:codedash@gmail.com">codedash@gmail.com</a>
+                </p>
+                <form class="feedback-form" onsubmit="event.preventDefault(); alert('Thank you for your feedback!'); this.reset();">
+                    <h3>Feedback</h3>
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="feedback-btn">Send Feedback</button>
+                </form>
+            </section>
+                    </body>
+        </html>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

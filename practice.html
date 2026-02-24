@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice - CodeDash</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Roboto:400,700|Fira+Mono|Montserrat:400,700|Lato:400,700|Poppins:400,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="test.html">Test</a></li>
+            <li><a href="challenges.html">Challenges</a></li>
+            <li><a href="progress.html">Progress</a></li>
+            <li class="settings-dropdown">
+                <a href="#settings" class="settings-icon" title="Settings"><i class="fas fa-cog"></i></a>
+                <div class="settings-menu">
+                    <div class="settings-option">
+                        <label>Theme</label>
+                        <div class="theme-switch">
+                            <span>Light</span>
+                            <label class="switch">
+                                <input type="checkbox" id="theme-toggle">
+                                <span class="slider"></span>
+                            </label>
+                            <span>Dark</span>
+                        </div>
+                    </div>
+                    <div class="settings-option">
+                        <label for="font-size">Font Size</label>
+                        <select id="font-size">
+                            <option value="16px">Small</option>
+                            <option value="18px" selected>Medium</option>
+                            <option value="20px">Large</option>
+                            <option value="24px">Extra Large</option>
+                        </select>
+                    </div>
+                    <div class="settings-option">
+                        <label for="font-style">Font Style</label>
+                        <select id="font-style">
+                            <option value="Roboto, sans-serif">Roboto</option>
+                            <option value="Fira Mono, monospace">Fira Mono</option>
+                            <option value="Montserrat, sans-serif">Montserrat</option>
+                            <option value="Lato, sans-serif">Lato</option>
+                            <option value="Poppins, sans-serif">Poppins</option>
+                        </select>
+                    </div>
+                    <div class="settings-option">
+                        <label for="backspace-toggle">Backspace Allowed</label>
+                        <label class="switch">
+                            <input type="checkbox" id="backspace-toggle" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </li>
+
+            <li class="profile-dropdown">
+                <a href="#profile" class="profile-icon"><i class="fas fa-user-circle"></i> Profile <i
+                        class="fas fa-caret-down"></i></a>
+                <div class="profile-menu">
+                    <a href="login.html">Login</a>
+                    <a href="signup.html">Sign Up</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="practice-area">
+            <div class="practice-controls">
+                <button id="start-typing" class="start-typing-btn">Start Typing</button>
+                <button id="reset-typing" class="start-typing-btn"
+                    style="margin-left:10px;background:#666;">Reset</button>
+                <label for="timed-select" style="margin-left:12px;font-weight:600;">Mode:</label>
+                <select id="timed-select" class="modern-select" style="margin-left:8px;">
+                    <option value="0">Select</option>
+                    <option value="30">30s</option>
+                    <option value="60">60s</option>
+                    <option value="120">120s</option>
+                </select>
+            </div>
+
+            <div class="practice-stats">
+                <div>Time: <span id="timer">00:00</span></div>
+                <div>WPM: <span id="wpm">0</span></div>
+                <div>Accuracy: <span id="accuracy">0%</span></div>
+            </div>
+
+            <label for="code-display" class="visually-hidden">Code to type</label>
+            <pre id="code-display" class="code-display" aria-live="polite"></pre>
+
+            <label for="typing-area">Type here:</label>
+            <textarea id="typing-area" class="typing-area" rows="8"
+                placeholder="Start typing after you click 'Start Typing'..." disabled></textarea>
+
+            <div style="margin-top:0.6rem;">
+                <div id="final-result" class="final-result" aria-live="polite"></div>
+            </div>
+
+            <div class="score-history">
+                <h3>Recent Scores</h3>
+                <ul id="score-list"></ul>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
